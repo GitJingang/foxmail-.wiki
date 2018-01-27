@@ -10,6 +10,6 @@
 3. 1. Port: 587, TLS
 4. Require Authentication: Yes
 
-关于zoho mail 的一些设置：
-地址：http://wenku.it168.com/d_001598070.shtml
+## 关于zoho mail 的一些设置：
+1. 地址：http://wenku.it168.com/d_001598070.shtml
 
